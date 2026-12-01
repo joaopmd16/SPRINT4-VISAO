@@ -1,0 +1,572 @@
+[
+  {
+    "image_id": "easy_00",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4603.9,
+    "texto_bruto": "retificada=True; fabricante_ocr=WEG Equipamentos; modelo=IE3 200L; num_serie=SN-2020-42098; tensao=380/660 V; corrente=45.2/26.1 A; potencia=11 kW; frequencia=50 Hz; grau_ip=IP44; data_fab=02/2020; cod_equipamento=EQ-2020-7912",
+    "campos": {
+      "modelo": "IE3 200L",
+      "num_serie": "SN-2020-42098",
+      "tensao": "380/660 V",
+      "corrente": "45.2/26.1 A",
+      "potencia": "11 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP44",
+      "data_fab": "02/2020",
+      "cod_equipamento": "EQ-2020-7912",
+      "fabricante": "WEG Equipamentos"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_01",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4455.8,
+    "texto_bruto": "retificada=True; fabricante_ocr=Parker Hannifin; modelo=ALTIVAR 31; num_serie=SN-2019-95181; tensao=208/360 V; corrente=68.0/39.3 A; potencia=22 kW; frequencia=60 Hz; grau_ip=IP44; data_fab=01/2019; cod_equipamento=EQ-2019-5557",
+    "campos": {
+      "modelo": "ALTIVAR 31",
+      "num_serie": "SN-2019-95181",
+      "tensao": "208/360 V",
+      "corrente": "68.0/39.3 A",
+      "potencia": "22 kW",
+      "frequencia": "60 Hz",
+      "grau_ip": "IP44",
+      "data_fab": "01/2019",
+      "cod_equipamento": "EQ-2019-5557",
+      "fabricante": "Parker Hannifin"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_02",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4513.9,
+    "texto_bruto": "retificada=True; fabricante_ocr=ABB Ltda; modelo=M2BAX 132; num_serie=SN-2013-59797; tensao=220/380 V; corrente=12.8/7.4 A; potencia=4 kW; frequencia=60 Hz; grau_ip=IP54; data_fab=06/2013; cod_equipamento=EQ-2013-8527",
+    "campos": {
+      "modelo": "M2BAX 132",
+      "num_serie": "SN-2013-59797",
+      "tensao": "220/380 V",
+      "corrente": "12.8/7.4 A",
+      "potencia": "4 kW",
+      "frequencia": "60 Hz",
+      "grau_ip": "IP54",
+      "data_fab": "06/2013",
+      "cod_equipamento": "EQ-2013-8527",
+      "fabricante": "ABB Ltda"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_03",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4493.1,
+    "texto_bruto": "retificada=True; fabricante_ocr=ABB Ltda; modelo=W22 160M; num_serie=SN-2013-96673; tensao=380/660 V; corrente=12.8/7.4 A; potencia=11 kW; frequencia=50 Hz; grau_ip=IP54; data_fab=12/2013; cod_equipamento=EQ-2013-7227",
+    "campos": {
+      "modelo": "W22 160M",
+      "num_serie": "SN-2013-96673",
+      "tensao": "380/660 V",
+      "corrente": "12.8/7.4 A",
+      "potencia": "11 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP54",
+      "data_fab": "12/2013",
+      "cod_equipamento": "EQ-2013-7227",
+      "fabricante": "ABB Ltda"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_04",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4507.0,
+    "texto_bruto": "retificada=True; fabricante_ocr=Weg Motores; modelo=M2BAX 132; num_serie=SN-2013-89840; tensao=380/660 V; corrente=9.2/5.3 A; potencia=22 kW; frequencia=50 Hz; grau_ip=IP66; data_fab=11/2013; cod_equipamento=EQ-2013-7216",
+    "campos": {
+      "modelo": "M2BAX 132",
+      "num_serie": "SN-2013-89840",
+      "tensao": "380/660 V",
+      "corrente": "9.2/5.3 A",
+      "potencia": "22 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP66",
+      "data_fab": "11/2013",
+      "cod_equipamento": "EQ-2013-7216",
+      "fabricante": "Weg Motores"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_05",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4477.4,
+    "texto_bruto": "retificada=True; fabricante_ocr=Grundfos; modelo=IE3 200L; num_serie=SN-2022-18675; tensao=380/660 V; corrente=9.2/5.3 A; potencia=4 kW; frequencia=50 Hz; grau_ip=IP66; data_fab=06/2022; cod_equipamento=EQ-2022-7482",
+    "campos": {
+      "modelo": "IE3 200L",
+      "num_serie": "SN-2022-18675",
+      "tensao": "380/660 V",
+      "corrente": "9.2/5.3 A",
+      "potencia": "4 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP66",
+      "data_fab": "06/2022",
+      "cod_equipamento": "EQ-2022-7482",
+      "fabricante": "Grundfos"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_06",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4687.5,
+    "texto_bruto": "retificada=True; fabricante_ocr=Bosch Rexroth; modelo=CM10-3; num_serie=SN-2018-86484; tensao=127/220 V; corrente=12.8/7.4 A; potencia=22 kW; frequencia=50 Hz; grau_ip=IP44; data_fab=05/2018; cod_equipamento=EQ-2018-9085",
+    "campos": {
+      "modelo": "CM10-3",
+      "num_serie": "SN-2018-86484",
+      "tensao": "127/220 V",
+      "corrente": "12.8/7.4 A",
+      "potencia": "22 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP44",
+      "data_fab": "05/2018",
+      "cod_equipamento": "EQ-2018-9085",
+      "fabricante": "Bosch Rexroth"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_07",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4537.4,
+    "texto_bruto": "retificada=True; fabricante_ocr=Grundfos; modelo=CM10-3; num_serie=SN-2019-88104; tensao=127/220 V; corrente=9.2/5.3 A; potencia=37 kW; frequencia=50 Hz; grau_ip=IP54; data_fab=02/2019; cod_equipamento=EQ-2019-9797",
+    "campos": {
+      "modelo": "CM10-3",
+      "num_serie": "SN-2019-88104",
+      "tensao": "127/220 V",
+      "corrente": "9.2/5.3 A",
+      "potencia": "37 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP54",
+      "data_fab": "02/2019",
+      "cod_equipamento": "EQ-2019-9797",
+      "fabricante": "Grundfos"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_08",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4641.0,
+    "texto_bruto": "retificada=True; fabricante_ocr=Weg Motores; modelo=VPL-B0/52F; num_serie=SN-2017-33416; tensao=208/360 V; corrente=28.4/16.4 A; potencia=37 kW; frequencia=50 Hz; grau_ip=IP55; data_fab=01/2017; cod_equipamento=EQ-2017-7126",
+    "campos": {
+      "modelo": "VPL-B0752F",
+      "num_serie": "SN-2017-33416",
+      "tensao": "208/360 V",
+      "corrente": "28.4/16.4 A",
+      "potencia": "37 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP55",
+      "data_fab": "01/2017",
+      "cod_equipamento": "EQ-2017-7126",
+      "fabricante": "Weg Motores"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "easy_09",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 4695.2,
+    "texto_bruto": "retificada=True; fabricante_ocr=Weg Motores; modelo=ALTIVAR 31; num_serie=SN-2024-17592; tensao=380/660 V; corrente=9.2/5.3 A; potencia=11 kW; frequencia=50 Hz; grau_ip=IP66; data_fab=06/2024; cod_equipamento=EQ-2024-2133",
+    "campos": {
+      "modelo": "ALTIVAR 31",
+      "num_serie": "SN-2024-17592",
+      "tensao": "380/660 V",
+      "corrente": "9.2/5.3 A",
+      "potencia": "11 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP66",
+      "data_fab": "06/2024",
+      "cod_equipamento": "EQ-2024-2133",
+      "fabricante": "Weg Motores"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_00",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 9733.8,
+    "texto_bruto": "retificada=True; fabricante_ocr=mea ET EE EE IE EL LE TEE ELD; modelo=| ALTIVER 31; num_serie=SN-2023-80686; tensao=; corrente=12.6/7.4 A; potencia=22 kW; frequencia=60 Hz; grau_ip=IP75; data_fab=10/2023; cod_equipamento=EQ-0202-9479",
+    "campos": {
+      "modelo": "ALTIVAR 31",
+      "num_serie": "SN-2023-80686",
+      "tensao": "",
+      "corrente": "12.6/7.4 A",
+      "potencia": "22 kW",
+      "frequencia": "60 Hz",
+      "grau_ip": "",
+      "data_fab": "10/2023",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_01",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 5726.6,
+    "texto_bruto": "retificada=True; fabricante_ocr=WEG Equipamentos; modelo=M2BAX 132; num_serie=SN-2019-92719; tensao=220/380 V; corrente=45.2/26.1 A; potencia=11 kW; frequencia=50 Hz; grau_ip=IP65; data_fab=04/2019; cod_equipamento=EQ-2019-2160",
+    "campos": {
+      "modelo": "M2BAX 132",
+      "num_serie": "SN-2019-92719",
+      "tensao": "220/380 V",
+      "corrente": "45.2/26.1 A",
+      "potencia": "11 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP65",
+      "data_fab": "04/2019",
+      "cod_equipamento": "EQ-2019-2160",
+      "fabricante": "WEG Equipamentos"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_02",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 5877.5,
+    "texto_bruto": "retificada=True; fabricante_ocr=Grundfos; modelo=ALTIVAR 31; num_serie=SN-2022-22363; tensao=220/380 V; corrente=68.0/39.3 A; potencia=4 kW; frequencia=60 Hz; grau_ip=IP66; data_fab=08/2022; cod_equipamento=EQ-2022-8651",
+    "campos": {
+      "modelo": "ALTIVAR 31",
+      "num_serie": "SN-2022-22363",
+      "tensao": "220/380 V",
+      "corrente": "68.0/39.3 A",
+      "potencia": "4 kW",
+      "frequencia": "60 Hz",
+      "grau_ip": "IP66",
+      "data_fab": "08/2022",
+      "cod_equipamento": "EQ-2022-8651",
+      "fabricante": "Grundfos"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_03",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 9869.2,
+    "texto_bruto": "retificada=False; fabricante_ocr=| Parker Hannifin |; modelo=| FC102.22kW i; num_serie=SN-2013-26373; tensao=127/220 V; corrente=; potencia=37 kW; frequencia=60 Hz; grau_ip=; data_fab=04/2013; cod_equipamento=",
+    "campos": {
+      "modelo": "FC102-22kW",
+      "num_serie": "SN-2013-26373",
+      "tensao": "127/220 V",
+      "corrente": "",
+      "potencia": "37 kW",
+      "frequencia": "60 Hz",
+      "grau_ip": "",
+      "data_fab": "04/2013",
+      "cod_equipamento": "",
+      "fabricante": "Parker Hannifin"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_04",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 7821.7,
+    "texto_bruto": "retificada=True; fabricante_ocr=Danfoss Brasil; modelo=: ee : | | - : : | sae; num_serie=SN-2016-62565; tensao=; corrente=45.2/26.1 A; potencia=2.2 kW; frequencia=50 Hz; grau_ip=IP37; data_fab=08/2016; cod_equipamento=EQ-2016-5345",
+    "campos": {
+      "modelo": "",
+      "num_serie": "SN-2016-62565",
+      "tensao": "",
+      "corrente": "45.2/26.1 A",
+      "potencia": "2.2 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP37",
+      "data_fab": "08/2016",
+      "cod_equipamento": "EQ-2016-5345",
+      "fabricante": "Danfoss Brasil"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_05",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 9165.1,
+    "texto_bruto": "retificada=True; fabricante_ocr=Parker Hannifin; modelo=RRA; num_serie=SN-2010-51104; tensao=; corrente=28.4/16.4 A; potencia=55 kW; frequencia=50 Hz; grau_ip=; data_fab=10/2010; cod_equipamento=EQ-2010-9320",
+    "campos": {
+      "modelo": "",
+      "num_serie": "SN-2010-51104",
+      "tensao": "",
+      "corrente": "28.4/16.4 A",
+      "potencia": "55 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "",
+      "data_fab": "10/2010",
+      "cod_equipamento": "EQ-2010-9320",
+      "fabricante": "Parker Hannifin"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_06",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 9896.0,
+    "texto_bruto": "retificada=True; fabricante_ocr=Schneider Electric; modelo=INDRAMAT; num_serie=SN-2011-87924; tensao=220/380 V; corrente=; potencia=; frequencia=; grau_ip=IP44; data_fab=10/2011; cod_equipamento=EQ-2011-9565",
+    "campos": {
+      "modelo": "INDRAMAT",
+      "num_serie": "SN-2011-87924",
+      "tensao": "220/380 V",
+      "corrente": "",
+      "potencia": "",
+      "frequencia": "",
+      "grau_ip": "IP44",
+      "data_fab": "10/2011",
+      "cod_equipamento": "EQ-2011-9565",
+      "fabricante": "Schneider Electric"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_07",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 7477.3,
+    "texto_bruto": "retificada=True; fabricante_ocr=Weg Motores; modelo=FC 102-22KW; num_serie=SN-2020-51441; tensao=220/380 V; corrente=28.4/16.4 A; potencia=55 kW; frequencia=50 Hz; grau_ip=IP54; data_fab=; cod_equipamento=EQ-2020-0808",
+    "campos": {
+      "modelo": "FC102-22kW",
+      "num_serie": "SN-2020-51441",
+      "tensao": "220/380 V",
+      "corrente": "28.4/16.4 A",
+      "potencia": "55 kW",
+      "frequencia": "50 Hz",
+      "grau_ip": "IP54",
+      "data_fab": "",
+      "cod_equipamento": "EQ-2020-0808",
+      "fabricante": "Weg Motores"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_08",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 9597.2,
+    "texto_bruto": "retificada=True; fabricante_ocr=Danfoss Brasil; modelo=VPL-80752F; num_serie=SN-2014-49651; tensao=208/360 V; corrente=; potencia=75 kW; frequencia=60 Hz; grau_ip=IP24; data_fab=; cod_equipamento=EQ-2014-3200",
+    "campos": {
+      "modelo": "VPL-B0752F",
+      "num_serie": "SN-2014-49651",
+      "tensao": "208/360 V",
+      "corrente": "",
+      "potencia": "75 kW",
+      "frequencia": "60 Hz",
+      "grau_ip": "IP24",
+      "data_fab": "",
+      "cod_equipamento": "EQ-2014-3200",
+      "fabricante": "Danfoss Brasil"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "medium_09",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 8349.4,
+    "texto_bruto": "retificada=True; fabricante_ocr=| si :; modelo=IES 200L 5; num_serie=; tensao=127/220 V; corrente=; potencia=75 kW; frequencia=; grau_ip=IP66; data_fab=06/2021; cod_equipamento=EQ-2021-5533",
+    "campos": {
+      "modelo": "IE3 200L",
+      "num_serie": "",
+      "tensao": "127/220 V",
+      "corrente": "",
+      "potencia": "75 kW",
+      "frequencia": "",
+      "grau_ip": "IP66",
+      "data_fab": "06/2021",
+      "cod_equipamento": "EQ-2021-5533",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_00",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 11204.4,
+    "texto_bruto": "retificada=True; fabricante_ocr=ABB Lida; modelo=See eet re.” & pe Te >; num_serie=; tensao=208/360 V; corrente=; potencia=4 kW; frequencia=; grau_ip=; data_fab=01/2018; cod_equipamento=EQ-2018-3088",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "208/360 V",
+      "corrente": "",
+      "potencia": "4 kW",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "01/2018",
+      "cod_equipamento": "EQ-2018-3088",
+      "fabricante": "ABB Ltda"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_01",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 12878.9,
+    "texto_bruto": "retificada=True; fabricante_ocr=RS © pe; modelo=Lf €3 2080; num_serie=; tensao=; corrente=; potencia=22 kW; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "IE3 200L",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "22 kW",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_02",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 12482.6,
+    "texto_bruto": "retificada=True; fabricante_ocr=Schmender Electric; modelo=W220 ¥; num_serie=; tensao=220/380 V; corrente=; potencia=4 kW; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "W22 160M",
+      "num_serie": "",
+      "tensao": "220/380 V",
+      "corrente": "",
+      "potencia": "4 kW",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": "Schneider Electric"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_03",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 13550.5,
+    "texto_bruto": "retificada=True; fabricante_ocr== eer 2 :; modelo=— wae; num_serie=; tensao=; corrente=; potencia=; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_04",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 13596.4,
+    "texto_bruto": "retificada=True; fabricante_ocr=; modelo=— ‘ “a Sea has; num_serie=; tensao=; corrente=; potencia=; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_05",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 13021.6,
+    "texto_bruto": "retificada=False; fabricante_ocr=— 7 Myths AF ag ;; modelo=f . “On 8; num_serie=; tensao=; corrente=; potencia=2 kW; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_06",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 12887.1,
+    "texto_bruto": "retificada=False; fabricante_ocr=—; modelo=— Sf any; num_serie=; tensao=; corrente=; potencia=; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_07",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 12700.2,
+    "texto_bruto": "retificada=True; fabricante_ocr=cna A TS; modelo=“za .; num_serie=; tensao=; corrente=; potencia=3 kW; frequencia=; grau_ip=; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "3 kW",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": ""
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_08",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 12143.4,
+    "texto_bruto": "retificada=True; fabricante_ocr=Weg Motores; modelo=| # DRAMAT; num_serie=; tensao=; corrente=; potencia=22 kW; frequencia=; grau_ip=IP05; data_fab=; cod_equipamento=",
+    "campos": {
+      "modelo": "INDRAMAT",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "22 kW",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "",
+      "cod_equipamento": "",
+      "fabricante": "Weg Motores"
+    },
+    "erro": null
+  },
+  {
+    "image_id": "hard_09",
+    "metodo": "tesseract_v2",
+    "tempo_ms": 11614.0,
+    "texto_bruto": "retificada=True; fabricante_ocr=Danfoss Bras/; modelo=| FLIG2- ZW _ WJ; num_serie=; tensao=; corrente=; potencia=22 kW; frequencia=; grau_ip=; data_fab=06/2021; cod_equipamento=",
+    "campos": {
+      "modelo": "",
+      "num_serie": "",
+      "tensao": "",
+      "corrente": "",
+      "potencia": "22 kW",
+      "frequencia": "",
+      "grau_ip": "",
+      "data_fab": "06/2021",
+      "cod_equipamento": "",
+      "fabricante": "Danfoss Brasil"
+    },
+    "erro": null
+  }
+]

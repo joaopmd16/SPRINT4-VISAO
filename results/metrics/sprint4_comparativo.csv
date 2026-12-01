@@ -1,0 +1,6 @@
+cenario,exact_match_pct,precisao_pct,campos_vazios_pct,easy_pct,medium_pct,hard_pct
+"Tesseract (Sprint 3, re-executado)",43.3,98.5,56.0,98.0,30.0,2.0
+Tesseract (Sprint 3) + so validacao,43.3,99.2,56.3,98.0,30.0,2.0
+Tesseract v2 (Sprint 4),62.7,95.9,34.7,100.0,73.0,15.0
+Multimodal (Sprint 3),78.0,95.9,18.7,100.0,100.0,34.0
+Multimodal (Sprint 3) + validacao,78.0,95.9,18.7,100.0,100.0,34.0
